@@ -1,0 +1,5 @@
+Standing rule from the user (28 Nov 2026): work all free make.fun bounties,
+skip paid ones, follow the six-step workflow (scout, research rules/top
+board, build fresh, test/mock-judge, verify checks green, submit & learn),
+act autonomously and report only results. This entry was built fresh in a
+chat session after the bounty opened, from the official kit rules.
